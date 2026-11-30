@@ -1,0 +1,20 @@
+# aviutl2-cli (au2) 用ビルド設定。
+# `au2 dev` などで cdylib をビルドし、成果物を .aux2 としてプラグインフォルダへ
+# シンボリックリンク配置する（Windows の開発者モード有効化が必要）。
+#
+# 注意: aviutl2-cli のバージョンにより項目名が異なる可能性がある。
+# 実際のスキーマは `au2 --help` / リポジトリ README で確認して調整すること。
+# https://github.com/sevenc-nanashi/aviutl2-cli
+
+[plugin]
+# 出力プラグイン種別: 汎用プラグイン (.aux2)
+type = "generic"
+name = "object_clipboard"
+
+# ビルド成果物 (target/release/object_clipboard.dll) を
+# %ProgramData%\aviutl2\Plugin\object_clipboard\object_clipboard.aux2 に配置する想定。
+install_subdir = "object_clipboard"
+
+# 言語ファイル。%ProgramData%\aviutl2\Language\ へ配置。
+[[language]]
+src = "i18n/English.object_clipboard.aul2"

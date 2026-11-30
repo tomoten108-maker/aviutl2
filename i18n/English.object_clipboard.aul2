@@ -1,0 +1,36 @@
+; ObjectClipboard - English language resource
+; Section name must match the plugin file name (object_clipboard).
+; Keys are the in-code (Japanese) strings passed to translate(); values are the English text.
+; Encoding: UTF-8
+
+[object_clipboard]
+プラグイン=Plugin
+プラグイン\オブジェクトをクリップボードにコピー=Plugin\Copy Objects to Clipboard
+プラグイン\オブジェクトをクリップボードから貼り付け=Plugin\Paste Objects from Clipboard
+プラグイン\オブジェクトを切り取ってクリップボードへ=Plugin\Cut Objects to Clipboard
+
+; Config dialog
+ObjectClipboard の設定=ObjectClipboard Settings
+貼り付け基準位置=Paste anchor
+カーソル位置=Cursor position
+現在フレーム=Current frame
+元位置=Original position
+衝突時の挙動=On collision
+スキップ=Skip
+下方向へずらす=Shift down
+中止=Abort
+テキスト形式も併せて書き込む=Also write plain-text form
+貼り付け後に選択状態にする=Select after paste
+ステータス通知=Status notifications
+
+; Status / notification messages ({0} = count)
+{0} 個のオブジェクトをコピーしました=Copied {0} object(s)
+{0} 個のオブジェクトを貼り付けました=Pasted {0} object(s)
+{0} 個を貼り付け、{1} 個をスキップしました=Pasted {0}, skipped {1}
+貼り付け可能なデータがありません=No pasteable data on the clipboard
+クリップボードのデータを解釈できませんでした=Could not parse clipboard data
+
+; Warnings (best-effort detection)
+参照先のシーンが見つかりません=Referenced scene not found
+貼り付け先に導入されていないスクリプトがあります=Some scripts are not installed on this instance
+コピー元と本体バージョンが異なります=Source app version differs from this instance
